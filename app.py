@@ -187,7 +187,7 @@ def preparar(urls):
 
 def url_valida(url):
     url = (url or "").strip()
-    if not url or " " in url:
+    if not url or any(c in url for c in " ,;\t"):
         return False
     host = host_normalizado(url)
     return "." in host and len(host) >= 4
@@ -404,9 +404,10 @@ aba_analise, aba_lote, aba_historico, aba_sobre = st.tabs(
 
 # ---- Aba 1: análise individual -------------------------------------------
 with aba_analise:
-    st.text_input("URL", key="campo_url", placeholder="https://www.exemplo.com.br",
-                  on_change=ao_analisar)
-    st.button("Analisar", type="primary", on_click=ao_analisar)
+    # Formulário: Enter e o botão disparam uma única análise (evita registro duplicado)
+    with st.form("form_url", border=False):
+        st.text_input("URL", key="campo_url", placeholder="https://www.exemplo.com.br")
+        st.form_submit_button("Analisar", type="primary", on_click=ao_analisar)
 
     st.caption("Ou teste com um exemplo:")
     colunas = st.columns(len(EXEMPLOS))
