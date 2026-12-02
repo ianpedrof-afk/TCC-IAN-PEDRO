@@ -309,4 +309,4 @@ Rio de Janeiro, 2026.
 
 **Base de dados:** PRASAD, A.; CHANDRA, S. PhiUSIIL: A diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning. *Computers & Security*, v. 136, 103545, 2024.
 
-**Uso de inteligência artificial:** a ferramenta Claude, da Anthropic, foi utilizada como apoio no planejamento da metodologia, no desenvolvimento e na depuração do código. Todo o conteúdo foi revisado e validado pelo autor, conforme a declaração incluída no TCC.
+**Uso de inteligência artificial:** a ferramenta Claude, da Anthropic, foi utilizada como apoio no planejamento da metodologia, no desenvolvimento e na depuração do código. Todo o conteúdo foi revisado e validado pelo autor, de acordo com a declaração incluída no TCC.
