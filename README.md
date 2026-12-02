@@ -268,7 +268,7 @@ A divisão dos dados e as partições de validação usam semente fixa (42) e s�
 
 ---
 
-## Limitações
+## Limites do projeto
 
 - O modelo analisa **apenas o nome do host**: golpes em domínio próprio com nome comum, ou hospedados no caminho de um site legítimo comprometido, tendem a passar despercebidos.
 - Há um **viés residual de subdomínio** herdado da base: serviços legítimos com subdomínio, como `mail.google.com`, podem receber pontuação alta.
@@ -309,4 +309,4 @@ Rio de Janeiro, 2026.
 
 **Base de dados:** PRASAD, A.; CHANDRA, S. PhiUSIIL: A diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning. *Computers & Security*, v. 136, 103545, 2024.
 
-**Uso de inteligência artificial:** a ferramenta Claude, da Anthropic, foi utilizada como apoio no planejamento da metodologia, no desenvolvimento e na depuração do código, na busca de fontes e na redação e revisão do texto. Todo o conteúdo foi revisado e validado pelo autor, conforme a declaração incluída no TCC.
+**Uso de inteligência artificial:** a ferramenta Claude, da Anthropic, foi utilizada como apoio no planejamento da metodologia, no desenvolvimento e na depuração do código. Todo o conteúdo foi revisado e validado pelo autor, conforme a declaração incluída no TCC.
