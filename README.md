@@ -32,7 +32,7 @@ Trabalho de Conclusão de Curso · Engenharia da Computação · Universidade Ve
 - [O protótipo](#o-protótipo)
 - [Estrutura do repositório](#estrutura-do-repositório)
 - [Como executar](#como-executar)
-- [Limitações](#limitações)
+- [Limites do projeto](#limites-do-projeto)
 - [Próximos passos](#próximos-passos)
 - [Autoria e como citar](#autoria-e-como-citar)
 
